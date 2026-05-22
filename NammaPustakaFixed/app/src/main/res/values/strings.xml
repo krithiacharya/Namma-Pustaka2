@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Pustaka</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_library">Library</string>
+    <string name="nav_borrowed">Borrowed</string>
+    <string name="nav_reviews">Reviews</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+
+    <!-- Book Categories -->
+    <string name="category_story">Story</string>
+    <string name="category_science">Science</string>
+    <string name="category_history">History</string>
+    <string name="category_kannada">Kannada</string>
+    <string name="category_mathematics">Mathematics</string>
+    <string name="category_other">Other</string>
+
+    <!-- Status -->
+    <string name="status_available">Available</string>
+    <string name="status_issued">Issued</string>
+    <string name="status_overdue">OVERDUE</string>
+
+    <!-- Actions -->
+    <string name="action_add_book">Add Book</string>
+    <string name="action_scan_qr">Scan QR</string>
+    <string name="action_return">Return</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Messages -->
+    <string name="msg_book_added">Book added successfully!</string>
+    <string name="msg_book_issued">Book issued successfully!</string>
+    <string name="msg_book_returned">Book returned successfully!</string>
+    <string name="msg_no_books">No books found.\nTap + to add your first book.</string>
+    <string name="msg_camera_required">Camera permission is required for QR scanning</string>
+
+    <!-- Kannada strings -->
+    <string name="app_name_kannada">ನಮ್ಮ ಪುಸ್ತಕ</string>
+    <string name="welcome_kannada">ಸ್ವಾಗತ!</string>
+</resources>

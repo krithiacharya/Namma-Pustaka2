@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NammaPustaka"
+        android:name=".NammaPustakaApp">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Add Book Activity -->
+        <activity
+            android:name=".ui.addbook.AddBookActivity"
+            android:exported="false"
+            android:label="Add New Book" />
+
+        <!-- QR Borrow Activity -->
+        <activity
+            android:name=".ui.borrow.QRBorrowActivity"
+            android:exported="false"
+            android:label="Scan &amp; Borrow"
+            android:screenOrientation="portrait" />
+
+        <!-- QR Generate Activity -->
+        <activity
+            android:name=".ui.borrow.QRGenerateActivity"
+            android:exported="false"
+            android:label="Book QR Code" />
+
+        <!-- Student Management Activity -->
+        <activity
+            android:name=".ui.students.StudentActivity"
+            android:exported="false"
+            android:label="Students" />
+
+        <!-- Book Detail Activity -->
+        <activity
+            android:name=".ui.catalog.BookDetailActivity"
+            android:exported="false"
+            android:label="Book Details" />
+
+        <!-- FileProvider for camera captures -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

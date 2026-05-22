@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_catalog"
+        android:icon="@drawable/ic_library"
+        android:title="Library" />
+
+    <item
+        android:id="@+id/nav_borrow"
+        android:icon="@drawable/ic_borrow"
+        android:title="Borrowed" />
+
+    <item
+        android:id="@+id/nav_review"
+        android:icon="@drawable/ic_review"
+        android:title="Reviews" />
+
+    <item
+        android:id="@+id/nav_leaderboard"
+        android:icon="@drawable/ic_leaderboard"
+        android:title="Leaderboard" />
+
+</menu>

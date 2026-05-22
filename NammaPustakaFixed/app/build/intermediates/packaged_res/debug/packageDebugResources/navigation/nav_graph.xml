@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_catalog">
+
+    <fragment
+        android:id="@+id/nav_catalog"
+        android:name="com.nammapustaka.ui.catalog.BookCatalogFragment"
+        android:label="Library"
+        android:icon="@drawable/ic_library" />
+
+    <fragment
+        android:id="@+id/nav_borrow"
+        android:name="com.nammapustaka.ui.borrow.BorrowFragment"
+        android:label="Transactions"
+        android:icon="@drawable/ic_borrow" />
+
+    <fragment
+        android:id="@+id/nav_review"
+        android:name="com.nammapustaka.ui.review.ReviewFragment"
+        android:label="Reviews"
+        android:icon="@drawable/ic_review" />
+
+    <fragment
+        android:id="@+id/nav_leaderboard"
+        android:name="com.nammapustaka.ui.leaderboard.LeaderboardFragment"
+        android:label="Leaderboard"
+        android:icon="@drawable/ic_leaderboard" />
+
+</navigation>
